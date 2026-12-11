@@ -1,0 +1,19 @@
+# game-thumbnail-cutover
+
+> A Python service for resizing game assets and serving signed thumbnails.
+
+## What this repository proves
+
+User outcome: A focused upload-to-thumbnail workflow for a game backend migration.
+Use case: game asset thumbnails
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url = os.environ.get("INFRAI_BASE_URL", "https://api.infrai.cc")`
+
+Infrai capabilities used: image.upload, image.resize, storage.bucket.create, storage.object.presign
+Runnable entry points: see README.md
+Verification sources: `tests/conftest.py`, `tests/test_thumbnail_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
